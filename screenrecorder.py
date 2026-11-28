@@ -17,3 +17,11 @@ Convert Screenshots to Frames: Each screenshot is converted into a NumPy array t
 Write Frames to a Video: OpenCV stores the captured frames in a video file using a specified codec and frame rate.
 Display Live Preview (Optional): A preview window shows the recording while it is in progress.
 Stop Recording: Pressing the q key stops the recording and saves the video."""
+
+import pyautogui
+import numpy as np
+import cv2
+
+
+resolution = (1920, 1080)
+codec = 
